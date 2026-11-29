@@ -70,11 +70,11 @@ I built the Flask control panel, Windows audio sender, and playback software on 
 
 ## Retail Price Checker
 
-**Android price terminals used across multiple retail branches.**
+**I built in-store Android price-check kiosks for a regional retail chain: 6,945 scans from October through 21 November 2026, 99.9% answered from its ERP in a 15.9 ms average lookup.**
 
-I connected the terminals to the retailer's SQL Server through a central .NET API. A delayed response from one scan could overwrite a newer price. I made the latest scan authoritative, cancelled superseded requests, and checked the scan identity before applying responses or timers. The regression covers the case where a previous lookup returns last.
+I delivered the Kotlin kiosk app, a .NET API on the chain's Windows server and a read-only SQL Server integration with its ERP end to end as the sole engineer. Each scan takes its depot and price list from the terminal's store assignment, so the kiosk shows that store's price for the scanned sale unit. Each completed barcode is a new scan, and a scan ID check keeps a late reply from replacing the newer item.
 
-*Kotlin, Android, ASP.NET Core, SQL Server.*
+*Kotlin, Android, C#, ASP.NET Core, SQL Server, SQLite.* [Full case study](https://github.com/berkaybakac/retail-price-checker-case-study)
 
 <a name="bank-transfer-notifications"></a>
 
