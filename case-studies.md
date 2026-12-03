@@ -22,7 +22,7 @@ The partner platform decides who may enter, and my agent owns the gate: the QR, 
 
 **An AI gateway built so the model never states a price and never spends beyond its budget. It writes and voices Kadans's store announcements, and one production account has completed over 650 copy requests and stored over 400 speech outputs.**
 
-Claude writes around placeholders and code puts in the prices and dates; copy with a stray digit or a broken placeholder is rejected. Each project has a prepaid balance and spend limits that Tellal checks before a paid call. Copy and speech settle separately, so retrying the speech leaves the completed copy charge alone, and a completed request sent again is replayed without another charge. A retry after a reply was lost mid-call can still reach the supplier again.
+Claude writes around placeholders and code puts in the prices and dates; copy with a stray digit or a broken placeholder is rejected, and ElevenLabs reads the accepted text. Each project has a prepaid balance and spend limits that Tellal checks before a paid call. Copy and speech settle separately, so retrying the speech leaves the completed copy charge alone, and a completed request sent again is replayed without another charge. A retry after a reply was lost mid-call can still reach the supplier again.
 
 [Full case study](https://github.com/berkaybakac/tellal-case-study)
 
