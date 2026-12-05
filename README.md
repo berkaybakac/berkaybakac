@@ -23,8 +23,6 @@ Software Engineer at Statek Stabil Teknoloji since December 2025 · Based in Tü
 - **[AnnounceFlow](https://github.com/berkaybakac/announceflow-case-study)** · Store audio that staff run from a browser, built so each Raspberry Pi keeps its music and schedule when the office PC is off. I diagnose live audio from the PC with telemetry at both ends, and deployments are documented at four locations. [Source code](https://github.com/berkaybakac/announceflow)
 - **[Havale Bildirim](https://github.com/berkaybakac/havale-bildirim-case-study)** · Tells a cashier that a bank transfer has arrived, typically within half a minute, at a till that handles about ten a day. Overlapping bank reads still record each transfer once, and a receipt that may already have printed comes out again only as a copy the cashier approves.
 
-## Open-source & personal
+## Open source
 
-- **[rag-supportbot](https://github.com/berkaybakac/rag-supportbot)** · Offline, document-grounded AI assistant for technical support teams: a full retrieval-augmented generation pipeline with LLaMA and FAISS.
 - **[android-page-to-pdf](https://github.com/berkaybakac/android-page-to-pdf)** · Offline Android app that captures pages in order with automatic page turns and hands the PDF to Samsung Notes.
-- **[rpi-location-audio-scheduler](https://github.com/berkaybakac/rpi-location-audio-scheduler)** · Location-aware audio scheduler for Raspberry Pi with systemd automation, offline caching and direct ALSA control.
