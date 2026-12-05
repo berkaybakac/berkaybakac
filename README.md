@@ -10,7 +10,7 @@ Coding agents write much of my code. A reviewer on a different model checks impo
 
 Software Engineer at Statek Stabil Teknoloji since December 2025 · Based in Türkiye · Open to international remote work, contracting and relocation.
 
-[Case studies](case-studies.md) · [Portfolio](https://berkaybakac.vercel.app/en/) · [LinkedIn](https://www.linkedin.com/in/berkay-bakac/)
+[Case studies](case-studies.md) · [Portfolio](https://berkaybakac.com/) · [LinkedIn](https://www.linkedin.com/in/berkay-bakac/)
 
 ## Production work
 
