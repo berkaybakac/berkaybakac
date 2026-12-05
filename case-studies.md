@@ -2,7 +2,7 @@
 
 Each of these systems is mine from the first conversation with the customer to support in the field. Every case study starts from the engineering problem, then shows the decisions that answered it, the real interface with test data and the field numbers behind them. The source code belongs to my employer.
 
-**[How I ship production changes with AI coding agents](https://github.com/berkaybakac/ai-native-workflow-case-study)** · I held a Windows release after a review showed that a restart could leave a second child’s classroom alert pending.
+**[How I ship production changes with AI coding agents](https://github.com/berkaybakac/ai-native-workflow-case-study)** · How I run coding agents on these systems: a brief that sets the scope and the evidence a change needs, one writer per repository, review by a different model, and a release call I make where the change is used.
 
 [Turnstile Device Agent](#turnstile) · [Tellal](#tellal) · [Kadans](#kadans-tellal) · [Restaurant Order Pickup](#restaurant-pickup) · [Guardian Pickup (VeliGeldi)](#veligeldi) · [Retail Price Checker](#retail-price-checker) · [AnnounceFlow](#announceflow) · [Havale Bildirim](#havale-bildirim)
 
@@ -30,7 +30,7 @@ Claude writes around placeholders and code puts in the prices and dates; copy wi
 
 ## Kadans
 
-**Spoken promotions for a grocery chain with 20+ branches, designed so a store keeps playing when it cannot reach headquarters. One store's player has reported 500+ completed announcement plays.**
+**Spoken promotions for a grocery chain with 20+ registered branches, designed so a store keeps playing when it cannot reach headquarters. In the branch where it is active, the player has reported 500+ completed announcement plays.**
 
 Eligible discounts from the chain's SQL Server ERP become Turkish announcements over the music, with the prices put in by code. Instead of sending play commands, the server publishes a versioned plan per branch, covering music, opening hours and prayer-time quiet periods, so Raspberry Pi players follow cached plans through network outages and send proof of play when they reconnect. Older players keep working during staged updates because the server still serves their plan format. After the office canary, the customer's server installs signed updates unattended, and if a player's restarted service fails its check, the updater tries to restore the previous version.
 
@@ -50,7 +50,7 @@ The cashier enters each order once at the Windows till and prints the receipts. 
 
 ## Guardian Pickup (VeliGeldi)
 
-**Authorized pickup for a private kindergarten in Türkiye, where the teacher, not the software, decides each handover. In daily use since August 2026, with 2,000+ classroom alerts sent each month.**
+**Authorized pickup for a private kindergarten in Türkiye, where the teacher, not the software, decides each handover. In daily use since August 2026, with 2,000+ classroom alerts sent in each measured month.**
 
 A guardian identifies at the entrance kiosk and takes an arrival photo. The school server sends it over SignalR to the child's classroom, where the teacher compares it with the registered portraits. Authorization stays on the school LAN so families can pick up during internet interruptions. A PostgreSQL transaction lets only one of two competing enrollments spend the last credit, while enrolled families can still pick up at zero balance. I upgrade the school's Windows server through signed maintenance jobs it fetches over outbound HTTPS, and a PostgreSQL checkpoint lets me restore the previous executable and database if recovery is needed.
 
