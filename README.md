@@ -10,7 +10,7 @@
 
 **Stack** Python, Go, C# / .NET, TypeScript · FastAPI, ASP.NET Core · PostgreSQL, SQL Server, SQLite · MQTT, Prometheus, Grafana · Docker, GitHub Actions · Linux, Raspberry Pi
 
-Software Engineer at Statek Stabil Teknoloji since December 2025, its sole software engineer · Based in Türkiye · Open to international remote work, contracting and relocation.
+Software Engineer at Statek Stabil Teknoloji since December 2025, its sole software engineer · Based in Türkiye.
 
 [Case studies](case-studies.md) · [Portfolio](https://berkaybakac.com/) · [LinkedIn](https://www.linkedin.com/in/berkay-bakac/)
 
