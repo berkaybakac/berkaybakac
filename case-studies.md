@@ -119,4 +119,4 @@ Each task starts with a brief that sets the scope and the evidence the change ne
 
 [How I ship production changes with AI coding agents](https://github.com/berkaybakac/ai-native-workflow-case-study)
 
-[Back to profile](README.md) · [Portfolio](https://berkaybakac.com/en/) · [LinkedIn](https://www.linkedin.com/in/berkay-bakac/)
+[Back to profile](README.md) · [Portfolio](https://berkaybakac.com/en/?utm_source=github&utm_campaign=profile) · [LinkedIn](https://www.linkedin.com/in/berkay-bakac/)

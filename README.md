@@ -2,7 +2,7 @@
 
 **Software Engineer at Statek Stabil Teknoloji since December 2025, based in Türkiye**
 
-[Portfolio](https://berkaybakac.com/en/) · [LinkedIn](https://www.linkedin.com/in/berkay-bakac/) · [Case studies](case-studies.md)
+[Portfolio](https://berkaybakac.com/en/?utm_source=github&utm_campaign=profile) · [LinkedIn](https://www.linkedin.com/in/berkay-bakac/) · [Case studies](case-studies.md)
 
 As the company's sole software engineer, I build, deploy and run its products end to end, from React interfaces and backend services to Raspberry Pi devices in the field. Depending on the product, they run on customers' own servers or on-site hardware and connect to SQL Server ERPs or bank APIs.
 
