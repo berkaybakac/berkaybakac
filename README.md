@@ -1,30 +1,34 @@
 # Berkay Bakaç
 
-**I design, build and run software that connects customers' existing systems with devices in the field.** I work out with each customer what the system must do, integrate it with what they already run, deploy it to their servers and devices, and keep it monitored and updated after launch.
+**Software Engineer at Statek Stabil Teknoloji since December 2025, based in Türkiye**
 
-- **Backend on systems customers already run.** Services and APIs on customers' own servers, integrated with SQL Server ERPs, bank APIs, a partner's access platform and receipt printers.
-- **Device fleets that keep working through outages.** Raspberry Pi turnstiles across seven cities request free passage when the partner's platform is down, and in-store players keep their schedule when the network drops. I ship their updates remotely, with a version to roll back to.
-- **Applied AI with the facts kept in code.** In the AI gateway I built, Claude writes store announcements and ElevenLabs voices them. Code puts in every price, copy with a stray digit is rejected, and each paid call checks a prepaid budget first.
+[Portfolio](https://berkaybakac.com/en/) · [LinkedIn](https://www.linkedin.com/in/berkay-bakac/) · [Case studies](case-studies.md)
 
-**How I work.** I design how my coding agents work. I set the technical approach, the scope of each task and the evidence a change needs before I accept it. Agents implement in parallel, and a different model reviews important changes against the same criteria. I weigh the findings against the code, the tests and how the system is used on site, then decide what gets fixed and what reaches production. **[How I ship production changes with AI coding agents](https://github.com/berkaybakac/ai-native-workflow-case-study)**
+As the company's sole software engineer, I build, deploy and run its products end to end, from React interfaces and backend services to Raspberry Pi devices in the field. Depending on the product, they run on customers' own servers or on-site hardware and connect to SQL Server ERPs or bank APIs.
 
-**Stack** Python, Go, C# / .NET, TypeScript · FastAPI, ASP.NET Core · PostgreSQL, SQL Server, SQLite · MQTT, Prometheus, Grafana · Docker, GitHub Actions · Linux, Raspberry Pi
+AI is part of the products and of how they are built. In Tellal, Claude writes store announcements and code inserts the ERP prices.
 
-Software Engineer at Statek Stabil Teknoloji since December 2025, its sole software engineer · Based in Türkiye.
+## Featured projects
 
-[Case studies](case-studies.md) · [Portfolio](https://berkaybakac.com/) · [LinkedIn](https://www.linkedin.com/in/berkay-bakac/)
+- **[Turnstile Device Agent](https://github.com/berkaybakac/turnstile-case-study)** · Raspberry Pi software connecting turnstiles in seven cities to a partner's access platform, with 90,000+ recorded access approvals. Where site policy permits, it requests free passage after a grace period if the partner remains unreachable.
+- **[Kadans](https://github.com/berkaybakac/kadans-case-study)** · In-store music, plus spoken promotions built from a grocery chain's ERP discounts. Players follow cached plans through network outages. In a November 2026 sample, one player had reported 500+ completed announcement plays.
+- **[Tellal](https://github.com/berkaybakac/tellal-case-study)** · LLM and speech gateway for Kadans announcements that checks estimated cost against a prepaid budget before each paid call.
 
-## Production work
+## Working with AI coding agents
 
-- **[Turnstile Device Agent](https://github.com/berkaybakac/turnstile-case-study)** · When the partner platform that grants entry stops answering, the Raspberry Pi software I built at each gym and studio turnstile applies the venue's outage policy: it requests free passage and keeps reconnecting. I run the fleet across seven cities, working with the partner's engineers and an on-site technician: 90,000+ recorded access approvals, and every update shipped remotely with a known-good version to fall back on.
-- **[Kadans](https://github.com/berkaybakac/kadans-case-study)** · Music and spoken promotions driven by SQL Server ERP discounts for a grocery chain with 20+ registered branches; in the branch where it is active, the Raspberry Pi player has reported 500+ completed announcement plays. The server publishes a versioned plan instead of commands, so players keep their schedule through network outages and older players keep working during staged updates. Each release passes an office canary before the customer's server installs it overnight.
-- **[Tellal](https://github.com/berkaybakac/tellal-case-study)** · An AI gateway that keeps Claude away from prices and every paid call inside a prepaid budget. Claude writes and ElevenLabs voices Kadans's Turkish store announcements, and one production account has completed over 650 copy requests. Copy and speech settle separately, so retrying the speech never bills the copy twice.
-- **[Restaurant Order Pickup](https://github.com/berkaybakac/restaurant-pickup-case-study)** · An order entered once at the till has to read the same on the receipt, the staff board, the pickup screen, the LED panel and the call over the music. A Raspberry Pi on site keeps them in step with no cloud behind it: over 15,000 orders, and October's volume about 2.5 times May's.
-- **[Guardian Pickup (VeliGeldi)](https://github.com/berkaybakac/guardian-pickup-case-study)** · A kindergarten's pickup runs on its own Windows PCs, so registered families can still collect their children when the internet drops. Teachers decide each handover from the arrival photo, the school has logged 2,000+ of these alerts as sent in each measured month, and I upgrade it through the school's filtered network with signed maintenance jobs.
-- **[Retail Price Checker](https://github.com/berkaybakac/retail-price-checker-case-study)** · The same barcode can cost different amounts in two stores, so the .NET API I built resolves each kiosk's store and price list on the server before it reads the chain's SQL Server ERP. It has handled over 6,900 lookups, and on the Android kiosk a late reply never replaces the latest scan.
-- **[AnnounceFlow](https://github.com/berkaybakac/announceflow-case-study)** · Store audio that staff run from a browser, built so each Raspberry Pi keeps its music and schedule when the office PC is off. I diagnose live audio from the PC with telemetry at both ends, and deployments are documented at four locations. [Source code](https://github.com/berkaybakac/announceflow)
-- **[Havale Bildirim](https://github.com/berkaybakac/havale-bildirim-case-study)** · Tells a cashier that a bank transfer has arrived, typically within half a minute, at a till that handles about ten a day. Overlapping bank reads still record each transfer once, and a receipt that may already have printed comes out again only as a copy the cashier approves.
+Each change starts with a defined scope and the evidence it needs. Agents work in parallel across repositories with one writer in each, and I check the user-visible result before deciding to release.
 
-## Open source
+[How I ship production changes with AI coding agents](https://github.com/berkaybakac/ai-native-workflow-case-study)
 
-- **[android-page-to-pdf](https://github.com/berkaybakac/android-page-to-pdf)** · Offline Android app that captures pages in order with automatic page turns and hands the PDF to Samsung Notes.
+## More projects
+
+- **[Restaurant Order Pickup](https://github.com/berkaybakac/restaurant-pickup-case-study)** · Ordering, pickup screens and spoken calls that run on site without internet, with over 15,000 orders recorded.
+- **[Guardian Pickup (VeliGeldi)](https://github.com/berkaybakac/guardian-pickup-case-study)** · Kindergarten pickup on the school's own network, where teachers decide each handover.
+- **[Retail Price Checker](https://github.com/berkaybakac/retail-price-checker-case-study)** · Android kiosks and a .NET API showing each store's price from the chain's ERP.
+- **[AnnounceFlow](https://github.com/berkaybakac/announceflow-case-study)** · Browser-managed store music, schedules and live audio on Raspberry Pi.
+- **[Havale Bildirim](https://github.com/berkaybakac/havale-bildirim-case-study)** · Windows app that alerts cashiers to bank transfers and records each one once.
+- **[android-page-to-pdf](https://github.com/berkaybakac/android-page-to-pdf)** · Offline Android app that captures pages in order and creates a PDF.
+
+## Stack
+
+Python, Go, C#, .NET, TypeScript, React, FastAPI, ASP.NET Core, PostgreSQL, SQL Server, SQLite, MQTT, Prometheus, Grafana, Docker, GitHub Actions, Linux
